@@ -8,6 +8,8 @@ Here is a link to our new video that shows our project actuating a fan:
 
 Here is a link to our code: [Code](https://github.com/ece4180finalprojectsmartthermostat/ece4180finalprojectsmartthermostat.github.io)
 
+Here is a link to our original website: https://ece4180finalprojectsmartthermostat.github.io/home.html
+
 
 Group members: Prerna Sarkar, Jacob A Sussman, Aishwarya Shashikumar
 
