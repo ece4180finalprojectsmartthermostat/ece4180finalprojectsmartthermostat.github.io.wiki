@@ -37,6 +37,11 @@ A Thermostat that displays Temperature, Pressure and Humidity measurements and a
 
 ●	Breadboard
 
+●	Power Switch
+
+●	Fan
+
+
 # Software Implementation
 
 ●	Thread 1(Main): Display values from Temperature, Pressure, Humidity sensor, based on set temp, display whether Heating or Cooling (along with speaker beep)
