@@ -67,7 +67,7 @@ A Thermostat that displays Temperature, Pressure and Humidity measurements and a
 
 ●	We successfully created an embedded Thermostat demo with multiple modes and capabilities.
 
-●	Possible Future Work for this project would be to actually integrate the heating and cooling functions into real-world heating and cooling devices.
+●	Possible Future Work for this project would be to actually integrate the heating and cooling functions into real-world heating and cooling devices in a home.
 
 
 
