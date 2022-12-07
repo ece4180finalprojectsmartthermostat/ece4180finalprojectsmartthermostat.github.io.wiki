@@ -17,19 +17,32 @@ A Thermostat that displays Temperature, Pressure and Humidity measurements and a
 
 Hardware Used
 ●	Mbed LPC1768
+
 ●	uLCD-144G2 – LCD for Display
+
 ●	BME280 – Temperature, Pressure, Humidity sensor
+
 ●	Bluetooth module 
+
 ●	2 Pushbuttons – to change units and to see rolling average of values
+
 ●	RGB Led – to show status (Heating(Red)/Cooling(Blue))
+
 ●	Speaker
+
 ●	Jumper wires
+
 ●	Breadboard
+
 Software Implementation
 ●	Thread 1(Main): Display values from Temperature, Pressure, Humidity sensor, based on set temp, display whether Heating or Cooling (along with speaker beep)
+
 ●	Thread 2: Display the Desired Temp
+
 ●	Thread 3: mbed's LED (heartbeat)
+
 ●	Thread 4: Read bluetooth control commands – Set Mode/Desired Temp values
+
 ●	PushButton interrupts
 
 Device Pinouts
@@ -41,6 +54,7 @@ Device Pinouts
 
 Summary of Results
 ●	We successfully created an embedded Thermostat demo with multiple modes and capabilities.
+
 ●	Possible Future Work for this project would be to actually integrate the heating and cooling functions into real-world heating and cooling devices.
 
 
