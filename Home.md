@@ -16,6 +16,7 @@ A Thermostat that displays Temperature, Pressure and Humidity measurements and a
 4. The thermostat can be also be set to a mode that allows a user to change the current temperature via bluetooth.
 
 Hardware Used
+
 ●	Mbed LPC1768
 
 ●	uLCD-144G2 – LCD for Display
@@ -53,6 +54,7 @@ Device Pinouts
 
 
 Summary of Results
+
 ●	We successfully created an embedded Thermostat demo with multiple modes and capabilities.
 
 ●	Possible Future Work for this project would be to actually integrate the heating and cooling functions into real-world heating and cooling devices.
