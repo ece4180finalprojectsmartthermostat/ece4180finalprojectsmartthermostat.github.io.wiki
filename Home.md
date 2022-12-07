@@ -11,7 +11,7 @@ Here is a link to our code: [Code](https://github.com/ece4180finalprojectsmartth
 Here is a link to our original website: https://ece4180finalprojectsmartthermostat.github.io/home.html
 
 
-Group members: Prerna Sarkar, Jacob A Sussman, Aishwarya Shashikumar
+Group members (and our sections): Prerna Sarkar(A), Jacob A Sussman(B), Aishwarya Shashikumar(A)
 
 # Smart Thermostat
 
