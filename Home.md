@@ -4,7 +4,7 @@ This is the Project information for our Smart Thermostat project.
 
 Here is a link to our original video: [Video](https://youtu.be/oKFxgwFuwjk)
 
-Here is a link to our new video that shows our project actuating a fan: 
+Here is a link to our new video that shows our project actuating a fan: https://www.youtube.com/watch?v=iH2fa_qoqYc
 
 Here is a link to our code: [Code](https://github.com/ece4180finalprojectsmartthermostat/ece4180finalprojectsmartthermostat.github.io)
 
